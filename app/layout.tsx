@@ -4,7 +4,7 @@ import Navbar from "@/app/components/Navbar"; // นำเข้า Navbar ท�
 
 // Metadata (ย้ายมาไว้ที่นี่ได้เพราะเป็น Server Component)
 export const metadata = {
-  title: "LUKMAN WEB",
+  title: "Pumwaree WEB",
   description: "Advanced Web Development",
 };
 

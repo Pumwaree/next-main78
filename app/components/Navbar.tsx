@@ -59,7 +59,7 @@ export default function Navbar() {
     <header className="site-header">
       <nav className="nav">
         <Link className="brand" href="/">
-          LUKMAN WEB
+          Pumwaree WEB
         </Link>
 
         <div className="spacer" />
